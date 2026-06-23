@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>फिजियोथेरेपी & नेचुरोपैथी</title>
+
+<!-- ICONS -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+body {
+  background: linear-gradient(to bottom,#f5fbf8,#eaf5ef);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 90vh; /* full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), /* overlay */
+    url('https://londonspd.com/blog/wp-content/uploads/2024/03/what-is-a-naturopathy.jpg'); /* ✅ your image here */
+
+  background-size: cover;       /* ✅ fills full area */
+  background-position: center;  /* ✅ center image */
+  background-repeat: no-repeat;
+
+  padding: 80px 20px;
+}
+
+.circle {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  overflow: hidden; /* ✅ keeps image inside circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  border: 6px solid #2aa65a;
+}
+
+/* IMAGE FIT */
+.circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* ✅ fills perfectly without distortion */
+}
+
+
+.circle h1 {color:#0b5f9c;font-size:28px;}
+.circle h2 {color:#2aa65a;}
+
+/* STRIP */
+.strip {
+  display:flex;
+  justify-content:space-around;
+  padding:20px;
+  margin:20px;
+  color:white;
+  border-radius:40px;
+  background:linear-gradient(90deg,#2aa65a,#0b5f9c);
+}
+
+/* TITLE */
+.section-title {
+  text-align:center;
+  margin:40px 0;
+  color:#0b5f9c;
+}
+
+/* SERVICE */
+.services {
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  padding:30px;
+}
+
+.card {
+  background:rgba(255,255,255,0.8);
+  backdrop-filter:blur(10px);
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover {
+  transform:translateY(-12px) scale(1.03);
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.icon-wrap {
+  width:70px;
+  height:70px;
+  background:linear-gradient(120deg,#2aa65a,#0b5f9c);
+  color:white;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:30px;
+  margin:auto;
+  margin-bottom:10px;
+}
+
+/* BENEFITS */
+.benefits-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 30px;
+  align-items: center;
+}
+
+/* VIDEO */
+.video-box iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 20px; /* ✅ rounded edges */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* RIGHT SIDE LIST */
+.benefit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* EACH BENEFIT ROW */
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 15px 20px;
+  border-left: 5px solid #2aa65a;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.benefit-item i {
+  font-size: 24px;
+  color: #2aa65a;
+}
+
+/* HOVER EFFECT */
+.benefit-item:hover {
+  transform: translateX(10px);
+  background: linear-gradient(90deg,#2aa65a,#0b5f9c);
+  color: white;
+}
+
+.benefit-item:hover i {
+  color: white;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+  .benefits-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CONTACT */
+.contact {
+  margin:20px;
+  padding:20px;
+  background:linear-gradient(120deg,#0b5f9c,#2aa65a);
+  color:white;
+  display:flex;
+  justify-content:space-around;
+  border-radius:20px;
+}
+
+/* FOOTER */
+footer {
+  background: #0f2e3d;
+  color: white;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center; /* ✅ center the grid */
+}
+
+/* ✅ 80% WIDTH CONTAINER */
+.footer-grid {
+  width: 80%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+/* MAP STYLE */
+.map-frame iframe {
+  width: 100%;
+  height: 180px;
+  border-radius: 20px; /* ✅ rounded corners */
+  border: none;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.social a {
+  color:white;
+  font-size:22px;
+  margin-right:12px;
+}
+
+.social a:hover {
+  color:#2aa65a;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:#25D366;
+  color:white;
+  padding:18px;
+  border-radius:50%;
+  font-size:25px;
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.1)}
+}
+
+/* ✅ BUBBLE */
+.bubble {
+  position:fixed;
+  bottom:0;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:rgba(42,166,90,0.3);
+  animation:floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+  from {transform:translateY(0);opacity:1;}
+  to {transform:translateY(-900px);opacity:0;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<div class="circle">
+<img src="logo.jpeg" alt="logo">
+</div>
+</section>
+
+<div class="strip">
+<div>💚 दर्द से राहत</div>
+<div>🌿 स्वस्थ जीवन</div>
+</div>
+
+<h2 class="section-title">हमारी सेवाएं</h2>
+
+<div class="services">
+
+<div class="card">
+<div class="icon-wrap"><i class="fas fa-spine"></i></div>
+<h3>स्पाइन थेरेपी</h3>
+</div>
+
+<div class="card">
+<div class="icon-wrap"><i class="fas fa-bone"></i></div>
+<h3>जोड़ों का दर्द</h3>
+</div>
+
+<div class="card">
+<div class="icon-wrap"><i class="fas fa-hand-holding-medical"></i></div>
+<h3>मैनुअल थैरेपी</h3>
+</div>
+
+<div class="card">
+<div class="icon-wrap"><i class="fas fa-running"></i></div>
+<h3>स्पोर्ट्स इंजरी</h3>
+</div>
+
+<div class="card">
+<div class="icon-wrap"><i class="fas fa-leaf"></i></div>
+<h3>नेचुरोपैथी</h3>
+</div>
+
+<div class="card">
+<div class="icon-wrap"><i class="fas fa-person-praying"></i></div>
+<h3>योग</h3>
+</div>
+
+</div>
+
+
+<h2 class="section-title">हमारे लाभ</h2>
+
+<div class="benefits-section">
+
+  <!-- LEFT: VIDEO -->
+  <div class="video-box">
+	<iframe src="https://www.youtube.com/embed/yX_byRcS7RI?si=0WyeLVpKZN506NSK" title="YouTube video"
+      frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+
+  <!-- RIGHT: BENEFITS -->
+  <div class="benefit-list">
+
+    <div class="benefit-item">
+      <i class="fas fa-pills"></i>
+      <p>बिना दवाई, बिना सर्जरी उपचार</p>
+    </div>
+
+    <div class="benefit-item">
+      <i class="fas fa-user-md"></i>
+      <p>अनुभवी एवं प्रशिक्षित विशेषज्ञ</p>
+    </div>
+
+    <div class="benefit-item">
+      <i class="fas fa-shield-alt"></i>
+      <p>आधुनिक उपकरणों के साथ सुरक्षित उपचार</p>
+    </div>
+
+    <div class="benefit-item">
+      <i class="fas fa-heart"></i>
+      <p>व्यक्तिगत देखभाल और बेहतर परिणाम</p>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="contact">
+<div>📞 +91 12345 67890</div>
+<div>📍 आपका स्वास्थ्य हमारी प्राथमिकता</div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+
+    <!-- MAP -->
+    <div class="map-frame">
+      <h3>Map</h3>
+     
+	  <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3607.4702331153844!2d82.8675498753848!3d25.28840067765232!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDE3JzE4LjIiTiA4MsKwNTInMTIuNSJF!5e0!3m2!1sen!2sus!4v1782231418399!5m2!1sen!2sus"></iframe>
+	  
+    </div>
+
+    <!-- ADDRESS -->
+    <div>
+      <h3>Address</h3>
+      <p>
+        सुइचक (उसारा) पुलिस चौकी के सामने, <br>गंगापुर से तहसील रोड,<br> गंगापुर (वाराणसी)
+      </p>
+    </div>
+
+    <!-- SOCIAL -->
+    <div>
+      <h3>Follow Us</h3>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/911234567890" class="whatsapp" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ✅ UPDATED BUBBLE SCRIPT -->
+<script>
+
+let idleTimer;
+let bubbleInterval;
+let isRunning = false;
+
+function resetTimer() {
+  clearTimeout(idleTimer);
+
+  if(isRunning){
+    clearInterval(bubbleInterval);
+    isRunning = false;
+  }
+
+  idleTimer = setTimeout(startBubbles,15000);
+}
+
+['mousemove','keydown','scroll','click','touchstart'].forEach(e=>{
+  window.addEventListener(e, resetTimer);
+});
+
+function startBubbles(){
+  isRunning = true;
+
+  bubbleInterval = setInterval(()=>{
+    let b = document.createElement("div");
+    b.classList.add("bubble");
+
+    b.style.left = Math.random()*window.innerWidth+"px";
+    let size = 20 + Math.random()*50;
+    b.style.width = size+"px";
+    b.style.height = size+"px";
+
+    document.body.appendChild(b);
+
+    setTimeout(()=>b.remove(),6000);
+  },300);
+}
+
+resetTimer();
+
+</script>
+
+</body>
+</html>
